@@ -1,0 +1,11 @@
+BENTO — PRIMEIRA VERSÃO
+
+Conteúdo:
+- index.html: interface do Bento
+- manifest.webmanifest e bento-icon.png: dados do app/ícone
+- sw.js: cache offline da interface após a primeira visita
+
+IMPORTANTE:
+Esta versão é um protótipo. Ela NÃO contém um modelo de inteligência artificial local. A fala usa a síntese de voz disponível no navegador e pode depender dos recursos de voz do iPhone.
+
+Para instalar como app no iPhone, os arquivos precisam estar publicados em um endereço HTTPS. Depois abra o endereço no Safari, toque em Compartilhar e escolha 'Adicionar à Tela de Início'. Abrir o HTML diretamente pelo app Arquivos não instala um PWA.
